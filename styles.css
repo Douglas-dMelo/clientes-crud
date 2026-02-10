@@ -6,63 +6,102 @@
 }
 
 body {
-  background: #f2f2f2;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5f2eea, #8b5cf6);
   display: flex;
   justify-content: center;
-  padding-top: 40px;
+  align-items: center;
 }
 
+/* Container central */
 .container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.card {
   background: #fff;
   width: 420px;
-  padding: 20px;
-  border-radius: 6px;
-  border: 1px solid #ddd;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
 }
 
-h2 {
+/* Título */
+.card h1 {
   text-align: center;
-  margin-bottom: 12px;
+  margin-bottom: 20px;
+  color: #333;
 }
 
+/* Formulário */
 .form {
   display: flex;
-  gap: 6px;
-  margin-bottom: 12px;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
 }
 
 .form input {
-  flex: 1;
-  padding: 6px;
-  font-size: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
 }
 
+.form input:focus {
+  outline: none;
+  border-color: #5f2eea;
+}
+
+/* Botão adicionar */
 .form button {
-  padding: 6px 10px;
-  background: #28a745;
-  color: #fff;
+  padding: 12px;
   border: none;
+  border-radius: 6px;
+  background: #5f2eea;
+  color: #fff;
+  font-weight: bold;
   cursor: pointer;
-  border-radius: 4px;
+  transition: 0.3s;
 }
 
-li {
+.form button:hover {
+  background: #4b23c8;
+}
+
+/* Lista */
+ul {
   list-style: none;
-  background: #f9f9f9;
-  border: 1px solid #ddd;
-  padding: 6px;
-  margin-bottom: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Item da lista */
+li {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 6px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 
+/* Botão excluir */
 li button {
-  background: #dc3545;
+  background: #ef4444;
   border: none;
-  color: #fff;
-  padding: 4px 8px;
+  color: white;
+  border-radius: 6px;
+  padding: 6px 10px;
   cursor: pointer;
-  border-radius: 4px;
+  transition: 0.3s;
+}
+
+li button:hover {
+  background: #dc2626;
 }
